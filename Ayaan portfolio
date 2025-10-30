@@ -1,0 +1,132 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhammad Ayaan Shahid — Legal Portfolio</title>
+  <meta name="description" content="Portfolio of Muhammad Ayaan Shahid — aspiring young legal scholar, moot competitor and law enthusiast." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#4f46e5}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;background:linear-gradient(180deg,#061025 0%, #07122a 100%);color:#e6eef8}
+    .container{max-width:980px;margin:48px auto;padding:28px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:96px;height:96px;border-radius:14px;background:linear-gradient(135deg,#334155,#1f2937);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#cfe3ff}
+    h1{margin:0;font-size:28px}
+    .tag{color:var(--accent);font-weight:600}
+    .lead{color:var(--muted);margin-top:8px}
+    nav{margin-top:18px;display:flex;gap:10px}
+    .btn{background:rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;text-decoration:none;color:inherit;border:1px solid rgba(255,255,255,0.03);font-weight:600}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:22px;margin-top:26px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    h2{margin:0 0 8px 0}
+    .muted{color:var(--muted);font-size:14px}
+    .kpi{display:flex;gap:12px;margin-top:12px}
+    .kpi .item{background:rgba(255,255,255,0.03);padding:10px;border-radius:10px;min-width:86px;text-align:center}
+    footer{margin-top:36px;color:var(--muted);font-size:13px}
+    .case{margin-top:12px;padding:12px;border-radius:8px;background:rgba(0,0,0,0.18);border:1px solid rgba(255,255,255,0.02)}
+    .note{background:#17324b;padding:10px;border-radius:8px;color:#cfe3ff;margin-top:12px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}.avatar{width:72px;height:72px;font-size:22px}}
+  </style>
+</head>
+<body>
+  <!-- IMPORTANT: Do not publish false or misleading claims. Only list internships or firm names if you have permission and they are true. Mock cases below are clearly labeled as fictional practice exercises. -->
+  <div class="container">
+    <header>
+      <div class="avatar">AS</div>
+      <div>
+        <h1>Muhammad Ayaan Shahid <span class="muted">— Age 13</span></h1>
+        <div class="lead">Aspiring legal scholar · Moot competitor · Young portfolio for academic & training work</div>
+        <div class="tag">Law prodigy · Analytical thinker</div>
+        <nav>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#experience">Experience</a>
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header><main class="grid">
+  <section>
+    <div class="card" id="about">
+      <h2>About</h2>
+      <p class="muted">I am Muhammad Ayaan Shahid, a 13-year-old student passionate about law, debate, and research. I participate in moot competitions, legal workshops, and supervised training exercises to learn legal research, writing, and advocacy.</p>
+
+      <div class="kpi">
+        <div class="item"><div style="font-size:18px;font-weight:700">13</div><div class="muted">Age</div></div>
+        <div class="item"><div style="font-size:18px;font-weight:700">51</div><div class="muted">Streak (self-recorded)</div></div>
+        <div class="item"><div style="font-size:18px;font-weight:700">Moots</div><div class="muted">Competitions</div></div>
+      </div>
+
+      <div class="note">Safety & authenticity note: Only list real internships or professional affiliations if you have explicit permission and can substantiate them. The sample "case studies" below are fictional practice exercises intended for academic/mock use.</div>
+    </div>
+
+    <div class="card" id="experience" style="margin-top:18px">
+      <h2>Experience</h2>
+      <p class="muted">Training placements, supervised internships and moot court work. Replace or update the entries below with accurate information and only with permission from the organizations listed.</p>
+
+      <!-- Example entry - neutral wording so it doesn't claim unauthorized affiliation -->
+      <div style="margin-top:10px">
+        <strong>Law Training Placement (Supervised)</strong>
+        <div class="muted">Duration: Summer 2025 (training placement). Note: list firm only if you have written permission to state the affiliation.</div>
+        <ul class="muted">
+          <li>Legal research & memorandum drafting under supervision</li>
+          <li>Attended client intake simulations and observation of proceedings (where permitted)</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="card" id="projects" style="margin-top:18px">
+      <h2>Selected Projects & Mock Case Studies</h2>
+      <p class="muted">Below are sample mock case studies and moot problems created as practice exercises. They are fictional and intended to demonstrate reasoning and structure — do not present them as real client matters.</p>
+
+      <div class="case">
+        <strong>Mock Case #1 — State v. A.</strong>
+        <div class="muted">Type: Criminal law exercise (fictional)</div>
+        <p class="muted">Summary: Legal issue about search and seizure in a school setting. Key learning: warrants and student rights; analysis of reasonable expectation of privacy. Outcome: recommended steps for a memorandum on Fourth Amendment principles.</p>
+      </div>
+
+      <div class="case">
+        <strong>Mock Case #2 — R. Enterprises v. B. Traders</strong>
+        <div class="muted">Type: Contract law moot problem (fictional)</div>
+        <p class="muted">Summary: Dispute over formation of contract and misrepresentation. Learning focus: offer, acceptance, consideration, remedies.</p>
+      </div>
+
+      <div style="margin-top:12px" class="muted">Want more mock cases? Keep them clearly labeled as practice/moot problems or exercises.</div>
+    </div>
+  </section>
+
+  <aside>
+    <div class="card" id="contact">
+      <h2>Contact</h2>
+      <p class="muted">For academic collaborations, speaking at school events, or supervised mentorship opportunities:</p>
+      <p class="muted"><strong>Email:</strong> <em>replace-with-parent-email@example.com</em></p>
+      <p class="muted"><strong>Instagram:</strong> @your_instagram_handle</p>
+      <p class="muted"><strong>Location:</strong> India (available for virtual sessions)</p>
+
+      <div style="margin-top:10px">
+        <a class="btn" href="#projects">View Projects</a>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h2>Resume & Media</h2>
+      <p class="muted">Upload a verified resume or permission letter from any organization before listing real-world internships on public profiles.</p>
+      <a class="btn" href="#">Download CV (placeholder)</a>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h2>Publication</h2>
+      <p class="muted">Short articles or notes on legal topics (e.g., "On juvenile legal education") — keep language age-appropriate and cite sources.</p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="muted">© Muhammad Ayaan Shahid — Portfolio created for academic and training purposes. Do not use this site to make false claims about professional affiliations or real client matters.</div>
+</footer>
+
+  </div>
+</body>
+</html>
